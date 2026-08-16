@@ -74,13 +74,13 @@
     </style>
 </head>
 <body class="bg-black text-white min-h-screen flex flex-col justify-between overflow-hidden">
-    <!-- Animated Background Slideshow -->
+    <!-- Animated Background Slideshow referencing the sim folder -->
     <div class="absolute inset-0 w-full h-full z-0 pointer-events-none">
         <div id="bg-slide-1" class="absolute inset-0 w-full h-full transition-all duration-1000 ease-in-out opacity-100 scale-105" style="transition: opacity 1.5s ease-in-out, transform 6s ease-out;">
-            <img src="image_bbcc15.jpg" alt="Omantel Blue" class="w-full h-full object-cover object-center">
+            <img src="sim/image_bbcc15.jpg" alt="Omantel Blue" class="w-full h-full object-cover object-center">
         </div>
         <div id="bg-slide-2" class="absolute inset-0 w-full h-full transition-all duration-1000 ease-in-out opacity-0 scale-100" style="transition: opacity 1.5s ease-in-out, transform 6s ease-out;">
-            <img src="image_bbcc37.jpg" alt="Omantel Warm" class="w-full h-full object-cover object-center">
+            <img src="sim/image_bbcc37.jpg" alt="Omantel Warm" class="w-full h-full object-cover object-center">
         </div>
     </div>
 
@@ -131,7 +131,6 @@
     </div>
 
     <script>
-        // Smooth crossfading background slideshow between the Omantel building photos
         let activeSlide = 1;
         setInterval(() => {
             const s1 = document.getElementById('bg-slide-1');
@@ -151,7 +150,6 @@
             }
         }, 6000);
 
-        // Character-by-character entrance animation for heading
         const textLines = ["Shaping tomorrow", "with vision and action."];
         const headingEl = document.getElementById('animated-heading');
         const charDelay = 30;
@@ -173,7 +171,6 @@
             headingEl.appendChild(lineSpan);
         });
 
-        // Staggered trigger for elements
         setTimeout(() => {
             document.querySelectorAll('.char-anim').forEach(el => el.classList.add('visible'));
         }, 200);
